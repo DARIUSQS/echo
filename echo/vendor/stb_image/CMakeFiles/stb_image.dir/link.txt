@@ -1,2 +1,0 @@
-"/usr/bin/gcc-ar" qc ../../../lib/libstb_image.a CMakeFiles/stb_image.dir/src/stb_image.cpp.o
-"/usr/bin/gcc-ranlib" ../../../lib/libstb_image.a
